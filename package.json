@@ -1,0 +1,38 @@
+{
+  "name": "atommint",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Zero-code Solana microtool hatchery (agents, scanners, SDK modules).",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts --out-dir dist",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint 'src/**/*.ts'",
+    "format": "prettier --write 'src/**/*.ts' 'docs/**/*.md'",
+    "demo": "tsx src/index.ts"
+  },
+  "keywords": [
+    "solana",
+    "microtools",
+    "code-generation",
+    "agents",
+    "scanners",
+    "sdk"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "@typescript-eslint/eslint-plugin": "^6.13.0",
+    "@typescript-eslint/parser": "^6.13.0",
+    "eslint": "^8.54.0",
+    "prettier": "^3.1.0",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.7.0",
+    "tsup": "^8.0.1",
+    "typescript": "^5.3.2"
+  }
+}
+
